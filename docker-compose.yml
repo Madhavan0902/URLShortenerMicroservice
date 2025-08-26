@@ -1,0 +1,6 @@
+services:
+  shortcodegeneratorservice:
+    image: ${DOCKER_REGISTRY-}shortcodegeneratorservice
+    build:
+      context: .
+      dockerfile: ShortCodeGeneratorService/Dockerfile
